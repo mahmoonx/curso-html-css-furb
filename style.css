@@ -1,0 +1,212 @@
+html {
+    scroll-behavior: smooth;
+}
+
+*, *::before, *::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+}
+
+header{
+    background-color: #5c351f;
+    font-size: 30px;
+    font-style: oblique;
+    padding: 20px;
+    color: rgb(247, 228, 211);
+    text-align: center;
+    
+}
+
+main{
+    background-color: #faebd7;
+}
+
+h2{
+  text-align: center;
+  font-size:  16pxrem;
+  color: #5c351f;
+  font-style: italic;
+  padding: 8px;
+  padding-bottom: 15px;
+  
+}
+
+.foto-perfil {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #5c351f;
+    display: block;
+    margin: 0 auto;
+}
+
+.subtitle {
+  text-align: center;
+  font-size:  16pxrem;
+  color: #5c351f;
+  font-style: italic;
+  padding: 8px;
+  padding-top: 10px;
+  padding: 60px;
+  border-bottom: 2px solid #5c351f;
+  
+}
+
+figcaption {
+  text-align: center;
+  font-size:  16pxrem;
+  color: #faebd7;
+  font-style: italic;
+  padding: 8px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #faebd7;
+}
+
+.hero{
+    background: linear-gradient(#faebd7, rgba(71, 31, 4, 0.55)),
+    url('img/capa.jpg') center/cover no-repeat;
+  height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.hero h1{
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.hero p{
+    opacity: .85;
+    margin-bottom: 20px;
+
+}
+
+
+
+.btn-hero{
+    background: #5c351f;
+    color: rgb(247, 228, 211);
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background .2s;
+}
+
+.btn-hero:hover {
+    background: #86421b;
+}
+
+.galeria {
+  display: flex;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-top: 15px;
+  background-color: #5c351f;
+}       
+
+.galeria figure {
+    margin: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+    border-radius: 8px;
+    background-color: #4b2a18; 
+    padding-bottom: 10px;
+}
+
+.galeria figure img {
+    border-radius: 8px 8px 0 0;
+    display: block;
+}
+
+.galeria figure:hover {
+    transform: translateY(-10px) scale(1.03); 
+    box-shadow: 0 15px 30px rgba(244, 218, 182, 0.5); 
+    z-index: 10;
+}
+
+#contatos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    max-width: 100%;
+    padding: 40px;
+    background-color:#faebd7;
+}
+
+.contatos-icons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.imginstagram, .imglinkedin, .imgwhatsapp, .imggit {
+    width: 65px; 
+    height: 65px; 
+    object-fit: contain; 
+    transition: transform 0.3s ease;
+    pointer-events: none; 
+}
+
+#insta, #kedin, #zap, #git{
+    background: #f8eddf;
+    color: var(--cor-principal);
+    text-align: center;
+    padding: 0;
+    border-radius: 500%;
+    box-shadow: 0 12px 24px #4d3222;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    height: 110px;
+    width: 110px;
+    font-size: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 1px solid #5c351f;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+#insta:hover, #kedin:hover, #zap:hover, #git:hover{
+    background: #f5e5d1;
+    transform: translateY(-4px) scale(1.05);
+    border-color: var(--cor-secundaria);
+    box-shadow: 0 15px 30px rgba(77, 50, 34, 0.4)
+}
+
+#insta a, #kedin a, #zap a, #git a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    color: inherit;
+    text-decoration: none;
+}
+footer {
+        padding-bottom: 20px;
+        padding-top: 15px;
+        font-size: 0.85rem;
+        text-align: center;
+        background-color: #5c351f;
+        color: #f5e5d1;
+}
